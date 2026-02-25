@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Lock</string>
+    <string name="admin_explanation">Screen Lock needs Device Admin permission to lock your screen when you tap the app icon.</string>
+    <string name="admin_description">Allows Screen Lock to lock your device screen instantly.</string>
+    <string name="accessibility_description">Screen Lock uses this service to lock your screen instantly when you tap the app icon. Works just like pressing the power button — fingerprint, face unlock, and PIN all work normally.</string>
+</resources>
